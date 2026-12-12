@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>从代码到实物：我的创客之旅</title>
+    <style>
+        /* 基础样式 */
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2c3e50;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+            --text-light: #7f8c8d;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        /* 导航栏 */
+        nav {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* 容器 */
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* 头部介绍 */
+        header {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: linear-gradient(135deg, var(--primary-color), #8e44ad);
+            color: white;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid white;
+            object-fit: cover;
+            margin-bottom: 1rem;
+        }
+
+        /* 模块样式 */
+        section {
+            background-color: var(--card-bg);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        h3 {
+            color: var(--primary-color);
+            margin: 1.5rem 0 1rem 0;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        /* 媒体展示区 */
+        .media-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .media-item {
+            flex: 1 1 300px;
+            background-color: #eee;
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+            color: var(--text-light);
+            border: 2px dashed #ccc;
+        }
+
+        .media-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .media-item video {
+            width: 100%;
+            display: block;
+            border-radius: 8px;
+        }
+
+        /* 标签 */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            background-color: #e1f0fa;
+            color: var(--primary-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* 团队列表 */
+        .team-list {
+            list-style: none;
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .team-list li {
+            background-color: var(--bg-color);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            section { padding: 1.5rem; }
+            .media-container { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <nav>
+        <a href="#about">个人介绍</a>
+        <a href="#course">课程过程</a>
+        <a href="#midterm">中期项目</a>
+        <a href="#final">期末创新</a>
+        <a href="#summary">总结思考</a>
+    </nav>
+
+    <div class="container">
+        
+        <!-- 个人介绍 -->
+        <header id="about">
+            <!-- 替换为您自己的头像 -->
+            <img src="https://via.placeholder.com/120" alt="个人头像" class="avatar">
+            <h1>你好，我是 [您的名字]</h1>
+            <p>一个热爱创造、致力于将“代码”转化为“实物”的创客</p>
+            <p style="font-size: 1rem; margin-top: 10px;">本网站记录了我在《从代码到实物》课程中的学习历程与DIY成果。</p>
+        </header>
+
+        <!-- 课程过程以及DIY成果 -->
+        <section id="course">
+            <h2>📚 课程过程与DIY成果</h2>
+            <p>在《从代码到实物》这门课程中，我经历了从零基础到能够独立完成软硬件结合项目的蜕变。课程涵盖了从底层硬件到上层软件的全栈知识，包括但不限于：</p>
+            
+            <div class="tags">
+                <span class="tag">Git 版本控制</span>
+                <span class="tag">3D建模与打印</span>
+                <span class="tag">二维图形与激光切割</span>
+                <span class="tag">电子焊接与SMT</span>
+                <span class="tag">嵌入式计算 (Arduino/ESP32)</span>
+                <span class="tag">电机与传感器</span>
+                <span class="tag">AI辅助编程</span>
+            </div>
+
+            <h3>🔧 日常练习与手搓成果</h3>
+            <p>这里展示我在课程各个章节中完成的练习作品，例如：使用立创EDA设计的简单PCB、利用3D打印制作的外壳、以及通过ESP32点亮LED、控制舵机等基础实验。</p>
+            
+            <div class="media-container">
+                <!-- 替换为您真实的图片或视频 -->
+                <div class="media-item">
+                    <img src="https://via.placeholder.com/600x400?text=3D建模与打印成果" alt="3D打印成果">
+                </div>
+                <div class="media-item">
+                    <!-- 如果您有本地视频，使用 <video src="videos/your-video.mp4" controls></video> -->
+                    <img src="https://via.placeholder.com/600x400?text=焊接与电路板调试" alt="电路板调试">
+                </div>
+            </div>
+            <p><em>（注：以上图片展示了我的3D建模打印实物以及基础电路焊接的过程。）</em></p>
+        </section>
+
+        <!-- 中期创客项目 -->
+        <section id="midterm">
+            <h2>🚀 中期创客项目：二手票2</h2>
+            <p><strong>项目简介：</strong> “二手票2”是一个致力于解决校园/社区闲置物品流转的创客项目。我们希望通过技术手段，让二手交易更加透明、便捷。</p>
+            
+            <h3>👥 团队介绍</h3>
+            <ul class="team-list">
+                <li><strong>[名字]</strong> - 硬件架构与3D外壳设计</li>
+                <li><strong>[名字]</strong> - 嵌入式开发与传感器调试</li>
+                <li><strong>[名字]</strong> - Web前端与后台逻辑（如适用）</li>
+            </ul>
+
+            <h3>🎥 DIY成果展示</h3>
+            <p>我们在中期项目中，利用ESP32作为主控，结合Wi-Fi模块，制作了一个可以实时显示和交互的实体原型设备。</p>
+            
+            <div class="media-container">
+                <div class="media-item">
+                    <!-- 替换为您的成果图 -->
+                    <img src="https://via.placeholder.com/800x500?text=二手票2+项目原型图" alt="中期项目原型">
+                </div>
+                <div class="media-item">
+                    <!-- 替换为您的演示视频 -->
+                    <img src="https://via.placeholder.com/800x500?text=二手票2+功能演示视频截图" alt="演示视频占位">
+                </div>
+            </div>
+            <p><strong>成果描述：</strong> 我们在中期阶段成功打通了软硬件链路，实现了设备的联网与基础功能，并通过3D打印制作了第一代外壳。</p>
+        </section>
+
+        <!-- 期末创新项目 -->
+        <section id="final">
+            <h2>🏆 期末创新项目：[您的期末项目名称]</h2>
+            <p><strong>项目简介：</strong> 在中期项目的基础之上，我们在期末进行了全面升级。引入更多传感器、优化了代码逻辑，并重新设计了更加美观实用的工业级外观。</p>
+            
+            <h3>👥 核心团队</h3>
+            <ul class="team-list">
+                <li><strong>[您的名字]</strong> - 项目负责人 / 全栈开发</li>
+                <li><strong>[队友名字]</strong> - 结构与工业设计</li>
+            </ul>
+
+            <h3>✨ 创新点与成品展示</h3>
+            <p>期末项目不仅注重功能实现，更注重用户体验。我们使用AI辅助编程优化了控制算法，并利用激光切割与3D打印技术完成了最终装配。</p>
+
+            <div class="media-container">
+                <div class="media-item">
+                     <img src="https://via.placeholder.com/800x600?text=期末项目+最终成品图1" alt="期末成果1">
+                </div>
+                <div class="media-item">
+                     <img src="https://via.placeholder.com/800x600?text=期末项目+最终成品图2" alt="期末成果2">
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 1.5rem;">🎬 项目运行视频</h3>
+            <div class="media-item" style="min-height: 400px;">
+                <!-- 可以使用 iframe 嵌入B站视频，或者使用 video 标签 -->
+                <p>视频文件占位（请在此处插入您的B站外链或本地视频标签）</p>
+                <!-- <iframe src="//player.bilibili.com/player.html?bvid=您的BV号" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" style="width:100%; height:100%;"> </iframe> -->
+            </div>
+        </section>
+
+        <!-- 课程总结和思考 -->
+        <section id="summary">
+            <h2>💡 课程总结与思考</h2>
+            <p><strong>从虚拟到现实的跨越：</strong> 以前写代码，成果只存在于屏幕里。但这门课让我真正体会到了“造物”的快乐。看着一行行代码变成现实中的灯光闪烁、电机转动，那种成就感是无与伦比的。</p>
+            
+            <p><strong>全栈思维的建立：</strong> 从Git的版本管理，到硬件PCB的绘制与焊接，再到嵌入式C语言的编写，最后到外壳的3D建模。我深刻认识到，一个优秀的创客项目需要软硬件的高度配合。遇到bug时，不仅要查代码，还要看电路虚焊、机械干涉等问题，这极大地锻炼了我解决复杂问题的能力。</p>
+            
+            <p><strong>工具与AI的赋能：</strong> 课程中提到的AI辅助编程（如GitHub Copilot或ChatGPT）极大地提高了我的开发效率。立创EDA和开源3D软件也让硬件设计的门槛大幅降低。技术不再是壁垒，创新思维才是核心。</p>
+            
+            <p><strong>未来的展望：</strong> 这门课虽然结束了，但我的创客之路才刚刚开始。我计划在未来继续深入学习物联网技术，将期末项目进一步完善并尝试开源，为开源社区贡献自己的一份力量。</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2024 [您的名字]. Built with ❤️ for the Maker Course.</p>
+        <p>Hosted on GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
