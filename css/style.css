@@ -1,0 +1,154 @@
+:root {
+    --ink: #20354b;
+    --accent: #1465ab;
+    --paper: #f4f7fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: #394e63;
+    font: 1rem/1.85 "PingFang SC", "Microsoft YaHei", sans-serif;
+    overflow-wrap: anywhere;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    gap: clamp(1rem, 5vw, 4rem);
+    padding: 0 1rem;
+    background: var(--ink);
+}
+
+nav a {
+    padding: 0.85rem 0;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav a:hover, nav a:focus-visible {
+    color: #9fdbff;
+    text-decoration: underline;
+    text-underline-offset: 0.4em;
+}
+
+main {
+    width: min(100% - 2rem, 62.5rem);
+    margin: 2rem auto;
+}
+
+header, section {
+    padding: clamp(1.25rem, 4vw, 2.75rem);
+    margin-bottom: 1.5rem;
+    background: white;
+    border-radius: 0.75rem;
+    box-shadow: 0 3px 12px #20354b0c;
+    scroll-margin-top: 5rem;
+}
+
+header {
+    background: linear-gradient(125deg, #1267ac, #654499);
+    color: white;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    line-height: 1.45;
+    text-wrap: balance;
+    margin: 0;
+}
+
+h1 {
+    font-size: clamp(1.6rem, 4vw, 2.5rem);
+}
+
+h2 {
+    color: var(--ink);
+    font-size: clamp(1.3rem, 3vw, 1.65rem);
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid #d8e8f7;
+}
+
+h3 {
+    color: var(--accent);
+    margin-top: 1.75rem;
+}
+
+p, ul, .gallery {
+    margin: 0.9rem 0 0;
+}
+
+ul {
+    padding-left: 1.4rem;
+}
+
+li + li {
+    margin-top: 0.6rem;
+}
+
+li::marker {
+    color: var(--accent);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 1rem;
+}
+
+figure {
+    margin: 0;
+    text-align: center;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: clamp(15rem, 42vw, 28rem);
+    object-fit: contain;
+    border-radius: 0.5rem;
+    background: var(--paper);
+}
+
+figcaption, .pending {
+    font-size: 0.95rem;
+    color: #536b82;
+}
+
+figcaption {
+    margin-top: 0.4rem;
+}
+
+.demo {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.55rem 1rem;
+    border-radius: 0.5rem;
+    color: white;
+    background: var(--accent);
+    text-decoration: none;
+}
+
+.demo:hover, .demo:focus-visible {
+    background: var(--ink);
+}
+
+@media (max-width: 36rem) {
+    nav {
+        justify-content: space-between;
+        gap: 0.75rem;
+        font-size: 0.875rem;
+        overflow-x: auto;
+    }
+
+    main {
+        margin: 1rem auto;
+    }
+}

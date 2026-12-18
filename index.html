@@ -3,227 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>从代码到实物：我的创客之旅</title>
-    <style>
-        /* 基础样式 */
-        :root {
-            --primary-color: #3498db;
-            --secondary-color: #2c3e50;
-            --bg-color: #f8f9fa;
-            --card-bg: #ffffff;
-            --text-color: #333333;
-            --text-light: #7f8c8d;
-        }
-        
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
-            line-height: 1.6;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-        }
-
-        /* 导航栏 */
-        nav {
-            background-color: var(--secondary-color);
-            color: white;
-            padding: 1rem;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            display: flex;
-            justify-content: center;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 1rem;
-            font-weight: 500;
-            transition: color 0.3s;
-        }
-
-        nav a:hover {
-            color: var(--primary-color);
-        }
-
-        /* 容器 */
-        .container {
-            max-width: 1000px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-
-        /* 头部介绍 */
-        header {
-            text-align: center;
-            padding: 3rem 1rem;
-            background: linear-gradient(135deg, var(--primary-color), #8e44ad);
-            color: white;
-            border-radius: 12px;
-            margin-bottom: 2rem;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-        }
-
-        header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        header p {
-            font-size: 1.2rem;
-            opacity: 0.9;
-        }
-
-        .avatar {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            border: 4px solid white;
-            object-fit: cover;
-            margin-bottom: 1rem;
-        }
-
-        /* 模块样式 */
-        section {
-            background-color: var(--card-bg);
-            padding: 2.5rem;
-            margin-bottom: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-        }
-
-        h2 {
-            color: var(--secondary-color);
-            border-bottom: 3px solid var(--primary-color);
-            padding-bottom: 0.5rem;
-            margin-bottom: 1.5rem;
-            display: inline-block;
-        }
-
-        h3 {
-            color: var(--primary-color);
-            margin: 1.5rem 0 1rem 0;
-        }
-
-        p {
-            margin-bottom: 1rem;
-            color: var(--text-light);
-        }
-
-        /* 媒体展示区 */
-        .media-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin: 1.5rem 0;
-        }
-
-        .media-item {
-            flex: 1 1 300px;
-            background-color: #eee;
-            border-radius: 8px;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 200px;
-            color: var(--text-light);
-            border: 2px dashed #ccc;
-        }
-
-        .media-item img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        .media-item video {
-            width: 100%;
-            display: block;
-            border-radius: 8px;
-        }
-
-        /* 标签 */
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            margin-top: 1rem;
-        }
-
-        .tag {
-            background-color: #e1f0fa;
-            color: var(--primary-color);
-            padding: 0.3rem 0.8rem;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            font-weight: 500;
-        }
-
-        /* 项目详情列表 */
-        .project-specs {
-            background-color: var(--bg-color);
-            padding: 1rem 1.5rem;
-            border-radius: 8px;
-            margin: 1rem 0;
-            list-style-type: none;
-        }
-        
-        .project-specs li {
-            margin-bottom: 0.5rem;
-            border-bottom: 1px dashed #ddd;
-            padding-bottom: 0.5rem;
-        }
-        .project-specs li:last-child {
-            border-bottom: none;
-            margin-bottom: 0;
-            padding-bottom: 0;
-        }
-
-        /* 团队列表 */
-        .team-list {
-            list-style: none;
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-            margin-top: 1rem;
-        }
-
-        .team-list li {
-            background-color: var(--bg-color);
-            padding: 0.5rem 1rem;
-            border-radius: 8px;
-            border-left: 4px solid var(--primary-color);
-        }
-
-        /* 页脚 */
-        footer {
-            text-align: center;
-            padding: 2rem;
-            color: var(--text-light);
-            font-size: 0.9rem;
-        }
-
-        /* 响应式 */
-        @media (max-width: 768px) {
-            header h1 { font-size: 2rem; }
-            section { padding: 1.5rem; }
-            .media-container { flex-direction: column; }
-        }
-    </style>
+    <title>🛠️ 从代码到实物：造你所想的极客之旅</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-    <!-- 导航栏 -->
-    <nav>
+    <nav aria-label="课程目录">
         <a href="#about">个人介绍</a>
         <a href="#course">课程过程</a>
         <a href="#midterm">中期项目</a>
@@ -231,133 +15,121 @@
         <a href="#summary">总结思考</a>
     </nav>
 
-    <div class="container">
-        
-        <!-- 个人介绍 -->
-        <header id="about">
-            <!-- 替换为您自己的头像 -->
-            <img src="https://via.placeholder.com/120" alt="个人头像" class="avatar">
-            <h1>你好，我是王颖</h1>
-            <p>一个热爱创造、致力于将“代码”转化为“实物”的创客</p>
-            <p style="font-size: 1rem; margin-top: 10px;">本网站记录了我在《从代码到实物》课程中的学习历程与DIY成果。</p>
+    <main>
+        <header>
+            <h1>🛠️ 从代码到实物：造你所想的极客之旅</h1>
+            <p><strong>课程总结与项目档案</strong> | 记录从一行行虚拟代码，到一个个触手可及实物的蜕变过程。</p>
         </header>
 
-        <!-- 课程过程以及DIY成果 -->
+        <section id="about">
+            <h2>👨‍💻 个人介绍</h2>
+            <p>你好，我是 <strong>[您的名字]</strong>。</p>
+            <p>在此之前，我对编程的认知仅停留在终端里打印出的字符，或是屏幕上滚动的网页。但《从代码到实物》这门课彻底打破了我的认知边界。我逐渐意识到，代码不应该只是困在屏幕里的像素，它可以通过传感器感知物理世界，通过电机改变物理世界。</p>
+            <p>在这个仓库中，我将分享我在本课程中的学习轨迹、踩过的坑、熬夜焊过的板子，以及最终完成的两个核心创客项目。</p>
+        </section>
+
         <section id="course">
-            <h2>📚 课程过程与DIY成果</h2>
-            <p>在《从代码到实物》这门课程中，我经历了从零基础到能够独立完成软硬件结合项目的蜕变。课程涵盖了从底层硬件到上层软件的全栈知识，包括但不限于：</p>
-            
-            <div class="tags">
-                <span class="tag">Git 版本控制</span>
-                <span class="tag">3D建模与打印</span>
-                <span class="tag">二维图形与激光切割</span>
-                <span class="tag">电子焊接与SMT</span>
-                <span class="tag">嵌入式计算 (Arduino/ESP32)</span>
-                <span class="tag">电机与传感器</span>
-                <span class="tag">AI辅助编程</span>
-            </div>
+            <h2>📚 课程过程与 DIY 基础成果</h2>
+            <p>《从代码到实物》是一门极其硬核的“全栈”课程。它要求我们不仅会写软件，还要懂硬件、懂结构、懂生产。在这个过程中，我点亮了以下技能树：</p>
 
-            <h3>🔧 日常练习与手搓成果</h3>
-            <p>这里展示我在课程各个章节中完成的练习作品，例如：使用立创EDA设计的简单PCB、利用3D打印制作的外壳、以及通过ESP32点亮LED、控制舵机等基础实验。</p>
-            
-            <div class="media-container">
-                <!-- 替换为您真实的图片或视频 -->
-                <div class="media-item">
-                    <img src="images/3D打印.jpg" alt="3D打印实物">
-                </div>
-                <div class="media-item">
-                    <!-- 如果您有本地视频，使用 <video src="videos/your-video.mp4" controls></video> -->
-                    <img src="images/pcb板.jpg" alt="pcb板焊接">
-                </div>
+            <h3>1. 工具与协作：Git &amp; 版本控制</h3>
+            <p>不再使用“新建文件夹-最终版-打死不改版”来管理代码。我学会了使用 Git 进行版本控制，将代码托管到 GitHub。这不仅让我的开发过程有迹可循，更为后来的“开源共享”打下了基础。</p>
+
+            <h3>2. 结构与制造：3D建模与激光切割</h3>
+            <p>通过开源软件（如 Fusion 360 / FreeCAD），我将脑海中的想法变成了数字模型。课程中关于<strong>激光切割（二维图形）</strong>和<strong>3D打印</strong>的章节让我印象深刻。我学会了考虑公差、设计模块化的卡扣，看着打印机一层层将 PLA 耗材堆叠成实物，那是创客独有的浪漫。</p>
+
+            <h3>3. 硬件与制造：从 EDA 到手工焊接</h3>
+            <p>我初次接触了立创 EDA 标准版，学习了如何画原理图、布线并生成 Gerber 文件去打样。而在电子焊接章节中，从最基础的直插元件手工焊接，到了解 SMT 表面贴装工艺，我第一次闻到了松香的味道，也体会到了“虚焊”带来的无尽折磨。</p>
+
+            <h3>4. 灵魂注入：嵌入式计算与传感器</h3>
+            <p>这是连接代码与实物的核心。从点亮第一个 LED 灯（Hello World），到使用 PWM 控制呼吸灯，再到读取光敏电阻、驱动舵机，我深刻理解了微控制器（MCU）作为“大脑”是如何通过 GPIO 引脚与外部世界对话的。</p>
+            <p><strong>🔧 基础练习留影：</strong></p>
+            <div class="gallery">
+                <figure>
+                    <img src="images/3D打印.jpg" alt="3D打印与结构设计" loading="lazy">
+                    <figcaption>3D打印与结构设计</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/pcb板.jpg" alt="PCB焊接与调试" loading="lazy">
+                    <figcaption>PCB焊接与调试</figcaption>
+                </figure>
             </div>
-            <p><em>（注：以上图片展示了我的3D建模打印实物以及基础电路焊接的过程。）</em></p>
         </section>
 
-        <!-- 中期创客项目：ESP32 掌机俄罗斯方块 -->
         <section id="midterm">
-            <h2>🚀 中期创客项目：ESP32 掌机俄罗斯方块</h2>
-            <p><strong>项目简介：</strong> 结合课程所学的嵌入式计算、屏幕显示与按键输入知识，我开发了一款基于 ESP32 芯片的便携式掌上游戏机。玩家可以通过物理按键控制屏幕上的方块，重温经典的俄罗斯方块游戏。</p>
-            
-            <h3>🛠️ 硬件与技术栈</h3>
-            <ul class="project-specs">
-                <li><strong>主控核心：</strong> ESP32-S3开发板（提供强大的处理能力与充足的GPIO）。</li>
-                <li><strong>显示模块：</strong>  TFT 彩色液晶屏（SPI通信），用于渲染游戏画面和UI。</li>
-                <li><strong>输入交互：</strong> 4个微动开关（左、右、下、旋转），通过引脚中断或轮询读取。</li>
-                <li><strong>外壳结构：</strong> 使用开源3D建模软件（如 Fusion 360 或 FreeCAD）设计，并进行 3D 打印。</li>
-                <li><strong>开发环境：</strong> Arduino IDE / VS Code + PlatformIO。</li>
+            <h2>🚀 中期项目：ESP32 掌机俄罗斯方块</h2>
+            <h3>💡 项目背景与动机</h3>
+            <p>学习完屏幕显示与按键输入后，我们决定复刻一代人的童年回忆——俄罗斯方块。它不仅是极佳的逻辑训练，更是对“实时刷新”、“矩阵运算”和“中断响应”的完美考验。结合课程所学，我们使用 <strong>ESP32</strong> 主控打造了这款便携式物理掌机。</p>
+
+            <h3>🛠️ 技术实现</h3>
+            <ul>
+                <li><strong>硬件架构</strong>：ESP32-S3 核心板，搭配 TFT SPI 彩色屏幕、4个微动开关（左/右/下/旋转/暂停），以及一块由 3D 打印制成的第一代原型外壳。</li>
+                <li><strong>软件逻辑</strong>：使用 C++ 编写。我们构建了 10x20 的二维数组来表示游戏矩阵，使用定时器中断处理方块的自然下落逻辑，并通过轮询扫描按键状态实现旋转与平移碰撞检测。</li>
+                <li><strong>视听反馈</strong>：成功消除一行时，蜂鸣器会播放特定的短促音效，极大地增强了打击感。</li>
             </ul>
 
-            <h3>👥 团队介绍</h3>
-            <ul class="team-list">
-                <li><strong>王颖</strong> - 核心逻辑编写（C++矩阵算法）与 TFT 屏幕驱动</li>
-                <li><strong>冯昊</strong> - 硬件电路设计（EDA）、按键焊接与 3D 外壳建模</li>
+            <h3>👥 团队与分工</h3>
+            <ul>
+                <li><strong>[王颖]</strong>：核心游戏逻辑编写（矩阵碰撞算法、得分系统）、TFT 屏幕驱动。</li>
+                <li><strong>[冯昊]</strong>：硬件电路搭建与焊接、3D 外壳建模、电源管理。</li>
             </ul>
 
-            <h3>🎥 DIY成果展示</h3>
-            <p>我们在中期项目中，成功将代码烧录进 ESP32，并实现了流畅的方块下落、消行判定以及计分系统。</p>
-            
-            <div class="media-container">
-                <div class="media-item">
-                    <!-- 替换为您的成果图 -->
-                    <img src="images/掌机图片.jpg" alt="ESP32掌机实物">
-                </div>
-                <div class="media-item">
-                    <!-- 替换为您的演示视频截图或视频 -->
-                    <video src="videos/esp32_demo.mp4" controls style="width: 100%; height: 100%; object-fit: cover; background-color: #000;"></video>
-                </div>
+            <h3>🎥 DIY 成果展示</h3>
+            <p>我们在中期阶段成功跑通了所有逻辑。虽然外壳还是裸露的电路板状态，但当按下旋转键，方块精准落下并消除的那一刻，我们知道“代码已经变成了实物”。</p>
+            <div class="gallery">
+                <figure>
+                    <img src="images/esp-game.jpg" alt="ESP32 掌机实物图" loading="lazy">
+                    <figcaption>ESP32 掌机实物图</figcaption>
+                </figure>
             </div>
-            <p><strong>成果描述：</strong> 在中期阶段，我们完成了软硬件的初步联调。虽然外壳还是“裸板”状态，但核心游戏逻辑已经跑通。通过这门课，我第一次体会到了代码在现实中物理交互的乐趣。</p>
+            <a class="demo" href="https://www.bilibili.com/video/BV1RJyczWEiA/" target="_blank" rel="noopener noreferrer">👉 点击此处观看 B 站演示视频</a>
         </section>
 
-        <!-- 期末创新项目 -->
         <section id="final">
-            <h2>🏆 期末创新项目：[您的期末项目名称]</h2>
-            <p><strong>项目简介：</strong> 在中期项目的基础之上，我们在期末进行了全面升级。引入更多传感器、优化了代码逻辑，并重新设计了更加美观实用的工业级外观。</p>
-            
-            <h3>👥 核心团队</h3>
-            <ul class="team-list">
-                <li><strong>[您的名字]</strong> - 项目负责人 / 全栈开发</li>
-                <li><strong>[队友名字]</strong> - 结构与工业设计</li>
+            <h2>🏆 期末创新项目：FocusCube 极客专注力屏蔽仪</h2>
+            <h3>🌐 设计思维与痛点洞察</h3>
+            <p>如果说中期项目是技术的堆砌，那么期末项目则必须引入<strong>设计思维（Design Thinking）</strong>。</p>
+            <p>我们发现，现代人极度依赖手机，市面上的“番茄钟 App”往往是伪需求，因为为了关闹钟去碰手机，反而会顺手刷半小时短视频。</p>
+            <p>因此，我们基于创客社群的开源精神，打造了一款<strong>从物理层面隔绝干扰</strong>的设备——FocusCube。</p>
+
+            <h3>🛠️ 创新点与技术栈（基于 ESP32-S2-Mini）</h3>
+            <ul>
+                <li><strong>绝佳的主控选型</strong>：我们放弃了传统 ESP32，选择了 <strong>ESP32-S2-Mini</strong>。利用其<strong>原生 USB OTG</strong> 特性，在专注期间，设备不仅能将手机锁在法拉第盒中，还能作为 USB HID 设备接管电脑键盘鼠标，彻底隔绝娱乐网页。</li>
+                <li><strong>物理交互构建</strong>：采用旋转编码器设定专注时间（如 45 分钟）。状态指示完全由 WS2812 环形灯带呈现（绿色呼吸代表专注，红色闪烁代表违规）。</li>
+                <li><strong>防作弊机制</strong>：利用霍尔传感器检测隔离盒的开启。若中途强行掀开盖子，触发报警并记录一次专注失败。</li>
             </ul>
 
-            <h3>✨ 创新点与成品展示</h3>
-            <p>期末项目不仅注重功能实现，更注重用户体验。我们使用AI辅助编程优化了控制算法，并利用激光切割与3D打印技术完成了最终装配。</p>
+            <h3>💼 商业价值与开源计划</h3>
+            <ul>
+                <li><strong>开源生态</strong>：我们将在 GitHub 开源全部固件代码，并在 Instructables 发布 3D 切割图纸。让极客社群可以二次开发。</li>
+                <li><strong>To B / To C 双轨商业模式</strong>：To C 端售卖 DIY 散件套件（极客享受动手乐趣）；To B 端与互联网公司合作，定制带有企业 Logo 的成品，作为员工福利或放置在“深度工作区”，商业想象空间巨大。</li>
+            </ul>
 
-            <div class="media-container">
-                <div class="media-item">
-                     <img src="https://via.placeholder.com/800x600?text=期末项目+最终成品图1" alt="期末成果1">
-                </div>
-                <div class="media-item">
-                     <img src="https://via.placeholder.com/800x600?text=期末项目+最终成品图2" alt="期末成果2">
-                </div>
-            </div>
-            
-            <h3 style="margin-top: 1.5rem;">🎬 项目运行视频</h3>
-            <div class="media-item" style="min-height: 400px;">
-                <!-- 可以使用 iframe 嵌入B站视频，或者使用 video 标签 -->
-                <p>视频文件占位（请在此处插入您的B站外链或本地视频标签）</p>
-                <!-- <iframe src="//player.bilibili.com/player.html?bvid=您的BV号" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" style="width:100%; height:100%;"> </iframe> -->
-            </div>
+            <h3>👥 团队与分工</h3>
+            <ul>
+                <li><strong>[您的名字]</strong>：ESP32-S2 嵌入式开发、USB HID 协议实现、状态机逻辑。</li>
+                <li><strong>[队友名字]</strong>：结构建模、激光切割外壳制作、商业企划。</li>
+            </ul>
+
+            <h3>✨ 成品展示</h3>
+            <p class="pending">FocusCube 外观（图片待补充）</p>
+            <p class="pending">专注模式：绿灯与倒计时（图片待补充）</p>
+            <p class="pending">FocusCube 防摸鱼演示视频（链接待补充）</p>
         </section>
 
-        <!-- 课程总结和思考 -->
         <section id="summary">
             <h2>💡 课程总结与思考</h2>
-            <p><strong>从虚拟到现实的跨越：</strong> 以前写代码，成果只存在于屏幕里。但这门课让我真正体会到了“造物”的快乐。看着一行行代码变成现实中的灯光闪烁、电机转动，尤其是亲手做出一个能玩的俄罗斯方块掌机，那种成就感是无与伦比的。</p>
-            
-            <p><strong>全栈思维的建立：</strong> 从Git的版本管理，到硬件PCB的绘制与焊接，再到嵌入式C++语言的编写，最后到外壳的3D建模。我深刻认识到，一个优秀的创客项目需要软硬件的高度配合。遇到bug时，不仅要查代码（比如矩阵越界），还要看电路（比如屏幕排线虚焊），这极大地锻炼了我解决复杂问题的能力。</p>
-            
-            <p><strong>工具与AI的赋能：</strong> 课程中提到的AI辅助编程（如GitHub Copilot或ChatGPT）极大地提高了我的开发效率。立创EDA和开源3D软件也让硬件设计的门槛大幅降低。技术不再是壁垒，创新思维才是核心。</p>
-            
-            <p><strong>未来的展望：</strong> 这门课虽然结束了，但我的创客之路才刚刚开始。我计划在未来继续深入学习物联网技术，给我的掌机加上 WiFi 联机对战功能，并尝试将其完全开源，为开源社区贡献自己的一份力量。</p>
+            <h3>1. 软硬结合的“破壁”体验</h3>
+            <p>以前写网页，只要代码不报错就行；现在做硬件，代码写得再完美，只要一根杜邦线虚接，或者传感器阈值没调好，系统就会直接崩溃。排查 Bug 的过程，让我学会了用万用表测电压，用示波器看波形。这种全栈解决问题的思维方式，比单纯学会某行代码珍贵得多。</p>
+
+            <h3>2. 创客精神与 AI 赋能</h3>
+            <p>课程大纲中提到了“AI、代码与实物”的结合。在这个期末项目中，我大量使用了 ChatGPT 辅助我编写和优化 C++ 的矩阵计算代码，查阅数据手册，极大地提高了开发效率。AI 降低了技术的门槛，让创意本身变得更加重要。</p>
+
+            <h3>3. 对开源社区的理解</h3>
+            <p>如果没有开源社区，我不可能几天内就驱动起一块陌生的 TFT 屏幕。我的项目也必将回归开源（Open Source）。技术的价值不在于私藏，而在于分享与共创。</p>
+            <p><strong>未来展望：</strong></p>
+            <p>我计划在未来的时间里，给期末项目的 FocusCube 加入一块墨水屏，甚至为其开发一个轻量级的手机小程序，使其真正成为可以商业化落地的生产力工具。感谢这门课，让我从一个“码农”，变成了一个真正的“Maker”。</p>
         </section>
-
-    </div>
-
-    <footer>
-        <p>© 2024 [您的名字]. Built with ❤️ for the Maker Course.</p>
-        <p>Hosted on GitHub Pages</p>
-    </footer>
-
+    </main>
 </body>
 </html>
